@@ -1,0 +1,17 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-dotenv==1.0.0
+
+actionlib==1.13.2
+angles==1.9.13
+base_local_planner==1.17.2
+move-base-msgs==1.14.1
+rospy==1.15.14
+rospkg==1.5.0
+
+rclpy==3.3.11
+nav2-msgs==1.1.13
+geometry-msgs==4.2.3
+
+pybluez @ git+https://github.com/pybluez/pybluez.git@82cbba8a1ebd4c1e3442dfafd8581d58c50fa39e
